@@ -1,5 +1,5 @@
 # python:3.14-alpine (multi-arch index), pinned for reproducible builds.
-FROM docker.io/library/python@sha256:a18b20ad69e74df6cf6d2e1b1a260d7a1ecf5380fd83b310f83ba88c461cf894
+FROM docker.io/library/python@sha256:d7b6a37ac99f6b70421289ab39653d5afa3442dbf8da38fe9da1faed005561d8
 
 ARG APP_VERSION=dev
 LABEL org.opencontainers.image.title="Endfield Check-in" \
